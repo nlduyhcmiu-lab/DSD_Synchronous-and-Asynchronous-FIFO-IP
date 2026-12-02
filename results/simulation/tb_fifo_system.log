@@ -1,0 +1,2 @@
+PASS tb_fifo_system
+tb/tb_fifo_system.sv:25: $finish called at 71351000 (1ps)

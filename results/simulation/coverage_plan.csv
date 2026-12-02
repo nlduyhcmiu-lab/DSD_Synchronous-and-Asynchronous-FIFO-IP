@@ -1,0 +1,9 @@
+Block,Planned coverage,Testbench,Status,Actual log or waveform
+SYNC,reset; fill; drain; blocked write/read; simultaneous; thresholds; wrap; random; alternate parameters,tb_fifo_sync,NOT RUN,
+ASYNC,reset; full/empty; blocked accesses; Gray transition; wrap; independent clock ratios; random; alternative parameters,tb_fifo_async,NOT RUN,
+PATTERN,generator hold; expected data; mismatch; saturating count,tb_pattern,NOT RUN,
+SNAPSHOT,multi-bit coherence; request/acknowledge,tb_cdc_snapshot,NOT RUN,
+APB_SLAVE,all registers; invalid/unaligned; RO writes; all strobes; back-to-back; wait states,tb_apb_fifo_slave,NOT RUN,
+APB_MASTER,poll sequence; random waits; sticky error,tb_apb_master_fsm,NOT RUN,
+SUPPORT,reset release; input debounce; HEX decode,tb_support,NOT RUN,
+SYSTEM,reset; fill; drain; continuous traffic; display; zero expected errors,tb_fifo_system,NOT RUN,

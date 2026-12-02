@@ -1,0 +1,2 @@
+PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=10 R_PERIOD=27 writes=401 reads=400 blocked_w=599 blocked_r=670 AF=2001 AE=1317
+tb/tb_fifo_async.sv:64: $finish called at 57078135 (1ps)

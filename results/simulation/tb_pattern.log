@@ -1,0 +1,2 @@
+PASS tb_pattern
+tb/tb_pattern.sv:22: $finish called at 490000 (1ps)

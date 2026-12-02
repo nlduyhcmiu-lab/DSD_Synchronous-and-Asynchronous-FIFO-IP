@@ -1,0 +1,2 @@
+PASS tb_support
+tb/tb_support.sv:20: $finish called at 203000 (1ps)

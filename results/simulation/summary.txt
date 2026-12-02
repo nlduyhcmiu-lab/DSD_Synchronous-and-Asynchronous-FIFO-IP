@@ -1,0 +1,13 @@
+results/simulation/async_alt.log:PASS tb_fifo_async WIDTH=12 DEPTH=8 W_PERIOD=10 R_PERIOD=27 writes=385 reads=384 blocked_w=607 blocked_r=670 AF=2022 AE=1321
+results/simulation/async_default.log:PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=10 R_PERIOD=27 writes=401 reads=400 blocked_w=599 blocked_r=670 AF=2001 AE=1317
+results/simulation/async_depth2.log:PASS tb_fifo_async WIDTH=8 DEPTH=2 W_PERIOD=10 R_PERIOD=27 writes=224 reads=223 blocked_w=762 blocked_r=819 AF=2012 AE=1867
+results/simulation/async_reader_fast.log:PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=23 R_PERIOD=10 writes=464 reads=463 blocked_w=573 blocked_r=601 AF=1131 AE=2072
+results/simulation/async_similar.log:PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=11 R_PERIOD=13 writes=884 reads=883 blocked_w=165 blocked_r=184 AF=930 AE=390
+results/simulation/sync_alt.log:PASS tb_fifo_sync WIDTH=12 DEPTH=10 writes=980 reads=979 blocked_w=28 blocked_r=86 both=456 AF=209 AE=253
+results/simulation/sync_default.log:PASS tb_fifo_sync WIDTH=8 DEPTH=16 writes=999 reads=998 blocked_w=15 blocked_r=79 both=464 AF=69 AE=205
+results/simulation/tb_apb_fifo_slave.log:PASS tb_apb_fifo_slave reads=11 writes_rejected=16 invalid=30 wait_transfers=4
+results/simulation/tb_apb_master_fsm.log:PASS tb_apb_master_fsm transfers=15
+results/simulation/tb_cdc_snapshot.log:PASS tb_cdc_snapshot
+results/simulation/tb_fifo_system.log:PASS tb_fifo_system
+results/simulation/tb_pattern.log:PASS tb_pattern
+results/simulation/tb_support.log:PASS tb_support

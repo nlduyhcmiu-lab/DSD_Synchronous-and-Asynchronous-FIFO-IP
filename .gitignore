@@ -1,0 +1,70 @@
+# ==============================================================================
+# Operating System & Editor Metadata
+# ==============================================================================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ==============================================================================
+# Backup & Scratch Files
+# ==============================================================================
+*.bak
+*.orig
+*.tmp
+*.before_v2
+*.before_*
+
+# ==============================================================================
+# Quartus Prime Generated Databases & Temporary Artifacts
+# ==============================================================================
+quartus/db/
+quartus/incremental_db/
+quartus/greybox_tmp/
+quartus/hc_output/
+quartus/qdb/
+quartus/*.qws
+quartus/c5_pin_model_dump.txt
+quartus/output_files/*.jditmp
+quartus/output_files/*.qmsg
+quartus/output_files/*.ddb
+
+# Explicitly preserve required Quartus project, constraint, debug, and output files
+!quartus/*.qpf
+!quartus/*.qsf
+!quartus/*.sdc
+!quartus/*.stp
+!quartus/output_files/*.sof
+!quartus/output_files/*.cdf
+!quartus/output_files/*.jdi
+!quartus/output_files/*.sld
+!quartus/output_files/*.pin
+!quartus/output_files/*.rpt
+!quartus/output_files/*.summary
+!quartus/output_files/*.smsg
+!quartus/output_files/*.done
+!quartus/output_files/*.csv
+!ip/fifo_pll/**
+
+# ==============================================================================
+# Simulation Executables, Libraries & Temporary Waveforms
+# ==============================================================================
+work/
+transcript
+vsim.wlf
+modelsim.ini
+*.vvp
+*.o
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+sync_sim
+demo_sim

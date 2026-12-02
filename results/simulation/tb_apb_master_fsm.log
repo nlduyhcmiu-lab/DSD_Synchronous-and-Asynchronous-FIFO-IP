@@ -1,0 +1,2 @@
+PASS tb_apb_master_fsm transfers=15
+tb/tb_apb_master_fsm.sv:30: $finish called at 890000 (1ps)

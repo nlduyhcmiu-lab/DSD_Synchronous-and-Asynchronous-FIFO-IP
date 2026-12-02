@@ -1,0 +1,2 @@
+PASS tb_fifo_sync WIDTH=8 DEPTH=16 writes=999 reads=998 blocked_w=15 blocked_r=79 both=464 AF=69 AE=205
+tb/tb_fifo_sync.sv:50: $finish called at 20710000 (1ps)

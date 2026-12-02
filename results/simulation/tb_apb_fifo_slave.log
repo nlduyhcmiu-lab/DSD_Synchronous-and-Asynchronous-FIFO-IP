@@ -1,0 +1,2 @@
+PASS tb_apb_fifo_slave reads=11 writes_rejected=16 invalid=30 wait_transfers=4
+tb/tb_apb_fifo_slave.sv:46: $finish called at 2770000 (1ps)

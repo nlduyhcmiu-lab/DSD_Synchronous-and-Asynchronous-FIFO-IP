@@ -1,0 +1,26 @@
+PASS tb_fifo_sync WIDTH=8 DEPTH=16 writes=999 reads=998 blocked_w=15 blocked_r=79 both=464 AF=69 AE=205
+tb/tb_fifo_sync.sv:50: $finish called at 20710000 (1ps)
+PASS tb_fifo_sync WIDTH=12 DEPTH=10 writes=980 reads=979 blocked_w=28 blocked_r=86 both=456 AF=209 AE=253
+tb/tb_fifo_sync.sv:50: $finish called at 20530000 (1ps)
+PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=10 R_PERIOD=27 writes=401 reads=400 blocked_w=599 blocked_r=670 AF=2001 AE=1317
+tb/tb_fifo_async.sv:64: $finish called at 57078135 (1ps)
+PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=23 R_PERIOD=10 writes=464 reads=463 blocked_w=573 blocked_r=601 AF=1131 AE=2072
+tb/tb_fifo_async.sv:64: $finish called at 48260135 (1ps)
+PASS tb_fifo_async WIDTH=8 DEPTH=16 W_PERIOD=11 R_PERIOD=13 writes=884 reads=883 blocked_w=165 blocked_r=184 AF=930 AE=390
+tb/tb_fifo_async.sv:64: $finish called at 27846135 (1ps)
+PASS tb_fifo_async WIDTH=12 DEPTH=8 W_PERIOD=10 R_PERIOD=27 writes=385 reads=384 blocked_w=607 blocked_r=670 AF=2022 AE=1321
+tb/tb_fifo_async.sv:64: $finish called at 56538135 (1ps)
+PASS tb_fifo_async WIDTH=8 DEPTH=2 W_PERIOD=10 R_PERIOD=27 writes=224 reads=223 blocked_w=762 blocked_r=819 AF=2012 AE=1867
+tb/tb_fifo_async.sv:64: $finish called at 56106135 (1ps)
+PASS tb_pattern
+tb/tb_pattern.sv:22: $finish called at 490000 (1ps)
+PASS tb_cdc_snapshot
+tb/tb_cdc_snapshot.sv:19: $finish called at 9670000 (1ps)
+PASS tb_apb_fifo_slave reads=11 writes_rejected=16 invalid=30 wait_transfers=4
+tb/tb_apb_fifo_slave.sv:46: $finish called at 2770000 (1ps)
+PASS tb_apb_master_fsm transfers=15
+tb/tb_apb_master_fsm.sv:30: $finish called at 890000 (1ps)
+PASS tb_support
+tb/tb_support.sv:20: $finish called at 203000 (1ps)
+PASS tb_fifo_system
+tb/tb_fifo_system.sv:25: $finish called at 71351000 (1ps)

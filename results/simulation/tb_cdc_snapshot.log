@@ -1,0 +1,2 @@
+PASS tb_cdc_snapshot
+tb/tb_cdc_snapshot.sv:19: $finish called at 9670000 (1ps)
